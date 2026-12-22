@@ -6,18 +6,20 @@ title: Travel Finder Privacy Policy
 
 Last updated: 22 December 2026
 
-Travel Finder helps you find the nearest public toilet, drinking water, ATM and free Wi-Fi. It has no ads and no analytics. You can use the whole app without signing in. Signing in with Google is optional. Data leaves your phone only when you rate or comment on a place, add or confirm a place, earn XP, set a nickname, sign in with Google, or send feedback.
+Travel Finder helps you find the nearest public toilet, drinking water, ATM and free Wi-Fi. It has no ads and no analytics. You can use the whole app without signing in. Signing in with Google is optional. To show places and maps, the app tells other services roughly which area you are in (see "Your location" and "What other services see"). Everything else leaves your phone only when you rate or comment on a place, add, confirm or report a place, earn XP, open your profile or a leaderboard, set a nickname, sign in with Google, or send feedback.
 
 ## Your location
 
 - The app asks for your location only while you use it, to find places near you.
-- Your location is used on your phone to sort places by distance and to check that you are near a place. The app does not send it to us, with two exceptions described under "Location, XP and added places" below: a rounded position for community places, and the pin position of a place you add.
+- Your exact location is used on your phone to sort places by distance and to check that you are near a place.
+- While the app is open and online, it asks our database (Google Firebase) for places that other users added in the map squares around you. Each square is up to about 55 km across, so this shows roughly which area you are in, not where exactly. We use it only to send back those places. We do not save it.
+- The app sends a more exact position in only two cases, described under "Location, XP and added places" below: a rounded position for community places, and the pin position of a place you add.
 - If you turn location off, you can still look at the map. The app cannot sort places by distance until you turn location back on.
 - Fake (mock) locations are refused when you earn XP or add a place.
 
 ## Account and nickname
 
-- The first time you rate, comment, add or confirm a place, or earn XP, the app creates an anonymous Firebase account with a random ID. It has no name or email.
+- The first time you rate, comment, add, confirm or report a place, earn XP, or open your profile or a leaderboard, the app creates an anonymous Firebase account with a random ID. It has no name or email.
 - You get an automatic nickname such as "Traveller 4821". You can change it to a nickname of 3 to 20 characters. The app refuses some offensive words.
 - Your nickname is public on the leaderboards unless you choose "Hide me from leaderboards". Do not use your real name or other personal information as a nickname.
 
@@ -51,7 +53,7 @@ Travel Finder helps you find the nearest public toilet, drinking water, ATM and 
 ## Ratings and comments
 
 - If you rate a place, the app stores your rating (cleanliness, whether the place is still there, whether it charges a fee, any comment you write and, for toilets, your optional answers about seated or squat toilets, toilet paper, soap and ticket gates) in Google Firebase, together with your random ID. It does not store your name, email, phone number or location.
-- When you use ratings, missions or places on Android, Firebase App Check sends a device and app integrity check to Google to verify that requests come from a genuine installation of Travel Finder.
+- When the app contacts our database on Android, including when it looks for places other users added, Firebase App Check sends a device and app integrity check to Google to verify that requests come from a genuine installation of Travel Finder.
 - Ratings, comments and added places are public. Anyone using the app can see them, so do not write personal information in a comment. Because the same random ID is stored on your ratings, comments, places and leaderboard entries, anyone who can read them can tell they come from the same account, but not who you are.
 - You can only rate a place when you are near it. The app checks this on your phone, and your location is not sent.
 
@@ -119,18 +121,20 @@ Questions: travelfinder.app@gmail.com
 
 最後更新：2026 年 12 月 22 日
 
-Travel Finder 協助你尋找最近的公廁、飲用水、提款機和免費 Wi-Fi。本 app 沒有廣告、沒有數據分析。你毋須登入也可使用所有功能，以 Google 登入屬選用。只有在你為地點評分或留言、新增或確認地點、賺取 XP、設定暱稱、以 Google 登入，或寄出意見時，相關內容才會離開你的手機。
+Travel Finder 協助你尋找最近的公廁、飲用水、提款機和免費 Wi-Fi。本 app 沒有廣告、沒有數據分析。你毋須登入也可使用所有功能，以 Google 登入屬選用。為了顯示地點和地圖，app 會讓其他服務大致得知你身處的範圍（詳見「你的位置」及「其他服務會看到甚麼」）。除此之外，只有在你為地點評分或留言、新增、確認或檢舉地點、賺取 XP、開啟個人檔案或排行榜、設定暱稱、以 Google 登入，或寄出意見時，相關內容才會離開你的手機。
 
 ## 你的位置
 
 - App 只會在你使用期間取得你的位置，用於尋找附近的地點。
-- 你的位置在手機上用於按距離排列地點，以及檢查你是否在地點附近。App 不會把位置傳送給我們，惟有兩個例外，詳見下文「位置、XP 與新增地點」：社群地點的概略位置（已捨入），以及你新增地點時標記的位置。
+- 你的準確位置會在手機上用於按距離排列地點，以及檢查你是否在地點附近。
+- 當 app 開啟並連線時，會向我們的資料庫（Google Firebase）查詢你附近地圖方格內由其他用戶新增的地點。每個方格最闊約 55 公里，因此只會顯示你大致身處的範圍，而不是準確位置。我們只會用它傳回這些地點，不會儲存。
+- App 只會在兩種情況下傳送較準確的位置，詳見下文「位置、XP 與新增地點」：社群地點的概略位置（已捨入），以及你新增地點時標記的位置。
 - 如你關閉定位，仍可查看地圖；重新開啟定位後，app 才能按距離排列附近的地點。
 - 賺取 XP 或新增地點時，app 會拒絕虛假（模擬）位置。
 
 ## 帳戶與暱稱
 
-- 你第一次評分、留言、新增或確認地點，或賺取 XP 時，app 會建立一個匿名 Firebase 帳戶，附有隨機編號，沒有姓名或電郵。
+- 你第一次評分、留言、新增、確認或檢舉地點、賺取 XP，或開啟個人檔案或排行榜時，app 會建立一個匿名 Firebase 帳戶，附有隨機編號，沒有姓名或電郵。
 - 你會獲得自動暱稱，例如「旅人 4821」。你可改為 3 至 20 字的暱稱。App 會拒絕部分不雅字詞。
 - 除非你選擇「唔喺排行榜顯示我」，否則你的暱稱會公開顯示在排行榜上。請勿以真實姓名或其他個人資料作暱稱。
 
@@ -164,7 +168,7 @@ Travel Finder 協助你尋找最近的公廁、飲用水、提款機和免費 Wi
 ## 評分及留言
 
 - 如你為地點評分，app 會把你的評分（衛生、是否還在、是否收費、你寫的留言，以及你選擇回答的廁所資料：坐廁或蹲廁、廁紙、肥皂和是否要入閘）連同你的隨機編號，儲存於 Google Firebase。我們不會儲存你的姓名、電郵、電話號碼或位置。
-- 當你在 Android 裝置上使用評分、任務或地點功能時，Firebase App Check 會將裝置及應用程式的完整性驗證資料傳送至 Google，以核實請求是否來自裝置上安裝的正版 Travel Finder。
+- 在 Android 裝置上，當 app 連接我們的資料庫時（包括查詢其他用戶新增的地點），Firebase App Check 會將裝置及應用程式的完整性驗證資料傳送至 Google，以核實請求是否來自裝置上安裝的正版 Travel Finder。
 - 評分、留言及新增的地點會公開顯示，所有 app 用戶均可看到，請勿在留言中寫下個人資料。由於你的評分、留言、地點和排行榜紀錄都帶有同一個隨機編號，能讀取這些資料的人可看出它們來自同一帳戶，但無法得知你是誰。
 - 你只能在地點附近評分。此檢查在你的手機上進行，你的位置不會被傳送。
 
@@ -232,18 +236,20 @@ App 會儲存你已下載的地點檔案及離線地圖、你上次選擇的類�
 
 最后更新：2026 年 12 月 22 日
 
-Travel Finder 帮你寻找最近的公厕、饮用水、取款机和免费 Wi-Fi。本 app 没有广告、没有数据分析。你无需登录就能使用全部功能，用 Google 登录是可选的。只有在你给地点评分或评论、添加或确认地点、获得 XP、设置昵称、用 Google 登录，或发送反馈时，相关内容才会离开你的手机。
+Travel Finder 帮你寻找最近的公厕、饮用水、取款机和免费 Wi-Fi。本 app 没有广告、没有数据分析。你无需登录就能使用全部功能，用 Google 登录是可选的。为了显示地点和地图，app 会让其他服务大致得知你所在的范围（详见“你的位置”和“其他服务会看到什么”）。除此之外，只有在你给地点评分或评论、添加、确认或举报地点、获得 XP、打开个人资料或排行榜、设置昵称、用 Google 登录，或发送反馈时，相关内容才会离开你的手机。
 
 ## 你的位置
 
 - App 只会在你使用期间获取你的位置，用于查找附近的地点。
-- 你的位置在手机上用于按距离排列地点，以及检查你是否在地点附近。App 不会把位置发送给我们，只有两个例外，详见下文“位置、XP 和添加的地点”：社区地点的大致位置（已取整），以及你添加地点时标记的位置。
+- 你的准确位置会在手机上用于按距离排列地点，以及检查你是否在地点附近。
+- 当 app 打开并联网时，会向我们的数据库（Google Firebase）查询你附近地图方格内由其他用户添加的地点。每个方格最宽约 55 公里，因此只会显示你大致所在的范围，而不是准确位置。我们只会用它返回这些地点，不会保存。
+- App 只会在两种情况下发送较准确的位置，详见下文“位置、XP 和添加的地点”：社区地点的大致位置（已取整），以及你添加地点时标记的位置。
 - 如果你关闭定位，仍然可以查看地图；重新开启定位后，app 才能按距离排列附近的地点。
 - 获得 XP 或添加地点时，app 会拒绝虚假（模拟）位置。
 
 ## 账号和昵称
 
-- 你第一次评分、评论、添加或确认地点，或获得 XP 时，app 会创建一个匿名 Firebase 账号，带有随机编号，没有姓名或邮箱。
+- 你第一次评分、评论、添加、确认或举报地点、获得 XP，或打开个人资料或排行榜时，app 会创建一个匿名 Firebase 账号，带有随机编号，没有姓名或邮箱。
 - 你会得到自动昵称，例如“旅人 4821”。你可以改成 3 至 20 个字的昵称。App 会拒绝部分不文明用语。
 - 除非你选择“不在排行榜显示我”，否则你的昵称会公开显示在排行榜上。请不要用真实姓名或其他个人信息作昵称。
 
@@ -277,7 +283,7 @@ Travel Finder 帮你寻找最近的公厕、饮用水、取款机和免费 Wi-Fi
 ## 评分和评论
 
 - 如果你给地点评分，app 会把你的评分（卫生、是否还在、是否收费、你写的评论，以及你选择回答的厕所信息：坐便或蹲便、卫生纸、肥皂和是否在闸机内）连同你的随机编号存储在 Google Firebase。我们不会存储你的姓名、邮箱、电话号码或位置。
-- 当你在 Android 设备上使用评分、任务或地点功能时，Firebase App Check 会把设备和应用的完整性验证信息发送给 Google，以确认请求来自正版的 Travel Finder。
+- 在 Android 设备上，当 app 连接我们的数据库时（包括查询其他用户添加的地点），Firebase App Check 会把设备和应用的完整性验证信息发送给 Google，以确认请求来自正版的 Travel Finder。
 - 评分、评论和添加的地点会公开显示，所有 app 用户都能看到，请不要在评论中写下个人信息。由于你的评分、评论、地点和排行榜记录都带有同一个随机编号，能读取这些数据的人可以看出它们来自同一个账号，但无法得知你是谁。
 - 你只能在地点附近评分。这项检查在你的手机上完成，你的位置不会被发送。
 
